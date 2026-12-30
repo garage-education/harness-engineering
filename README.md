@@ -1,4 +1,4 @@
-# Building an Agent Harness with Spring AI
+# Building an Agent Harness
 
 Oct 10, 2026 · @Ahmed Hassanien
 
